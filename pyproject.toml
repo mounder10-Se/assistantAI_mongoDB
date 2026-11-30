@@ -1,0 +1,26 @@
+[project]
+name = "smartdb-assistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "mounder10-Se", email = "mounder.semroun@univ-constantine2.dz" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "langchain>=1.5.2",
+    "langchain-mcp-adapters==0.3.2",
+    "langchain-ollama>=1.2.0",
+    "langchain-tavily>=0.2.18",
+    "mcp[cli,client]>=1.24,<2",
+    "pymongo>=4.20.2",
+    "rich>=15.0.0",
+]
+
+[project.scripts]
+smartdb-assistant = "smartdb_assistant:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
